@@ -29,7 +29,7 @@ int spec() {
     + // addition
     - // subtraction
     / // division
-    * // multiply (suffix & prefix: suffix)
+    * // multiply (suffix: reference, prefix: dereference, infix: multiply)
     = // assignment
     == // compare 
     & // bitwise AND (suffix & prefix: reference)
